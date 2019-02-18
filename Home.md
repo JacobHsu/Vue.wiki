@@ -1,4 +1,5 @@
-`Vue.JS`結合了`React（組件化思路）`以及`Angular（html模板增強語法）`的精華  
+
+[Vue.js](http://cn.vuejs.org/guide/) 結合了`React（組件化思路）`以及`Angular（html模板增強語法）`的精華  
 
 
 ![lifecycle](https://cn.vuejs.org/images/lifecycle.png)
