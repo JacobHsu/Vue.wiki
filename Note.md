@@ -12,3 +12,8 @@ cli components `<template>` 記得用 `<div>`包裹
   </div>
 </template>
 ```
+
+
+>  [Vue warn]: Do not use built-in or reserved HTML elements as component id: dialog 
+
+Vue 組件的名稱最好不要和原生 HTML 標籤相同。
