@@ -1,4 +1,4 @@
-cli components `<template>` 記得用 `<div>`
+cli components `<template>` 記得用 `<div>`包裹
 
 初學vue常見一些錯誤  
 > ERROR in ./node_modules/vue-loader/lib/template-compiler?{"id":"data-v-
